@@ -258,3 +258,17 @@
     except Iamport.HttpError as http_error:
         # HTTP not 200 응답 에러 처리
         pass
+
+구매자 빌키 관리
+----------------
+
+구매자의 빌링키 정보 조회
+
+.. code-block:: python
+
+    customer_uid = '000000'
+    try:
+        iamport.customer_get(customer_uid)
+    except iamport.ResponseError as e:
+        # 응답 에러 처리
+        pass
